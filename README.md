@@ -1,4 +1,4 @@
-contrlll | Казань | [GitHub](https://github.com/contrlll)
+Артём | @artem_266 | Казань | [GitHub](https://github.com/contrlll)
 
 ---
 
